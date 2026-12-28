@@ -18,7 +18,11 @@ async function reselectImage(page: Page, mode: "photo" | "passport") {
 test("guide branding and canonical links follow the public route", async ({
   page,
 }) => {
-  const origin = process.env.SITE_URL?.trim() || "https://indiaevisaguide.com";
+  const origin = new URL(
+    process.env.SITE_URL?.trim() || "https://www.indiaevisaguide.com",
+  );
+  if (origin.hostname === "indiaevisaguide.com")
+    origin.hostname = "www.indiaevisaguide.com";
   for (const path of ["/", "/problems/airport-names/"]) {
     await page.goto(path);
     await expect(page).toHaveTitle(/India e-Visa Guide/);

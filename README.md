@@ -1,8 +1,8 @@
 # India e-Visa Guide
 
-[India e-Visa Guide](https://indiaevisaguide.com/) is an independent static field guide for India’s official e-Visa form. Search a confusing field or follow the continuous walkthrough beside the official form. Look up airport names and prepare a passport PDF/photo locally. Old guide links still open the matching field on home. Complete the application and make payments only on the government portal.
+[India e-Visa Guide](https://www.indiaevisaguide.com/) is an independent static field guide for India’s official e-Visa form. Search a confusing field or follow the continuous walkthrough beside the official form. Look up airport names and prepare a passport PDF/photo locally. Old guide links still open the matching field on home. Complete the application and make payments only on the government portal.
 
-The build uses `https://indiaevisaguide.com` for canonical links, the sitemap and robots.txt. Set `SITE_URL` only to override that origin.
+The build uses `https://www.indiaevisaguide.com` for canonical links, the sitemap and robots.txt. Set `SITE_URL` only to override that origin. The bare domain is normalized to `www` to match the production redirect.
 
 ## Run locally
 

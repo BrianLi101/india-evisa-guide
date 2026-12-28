@@ -3,7 +3,7 @@
 **Status:** Search and walkthrough revision (17 October 2026)
 **Audience:** Codex and human contributors  
 **Project:** Independent, privacy-first helper for India's official e-Visa application  
-**Guide:** https://indiaevisaguide.com/
+**Guide:** https://www.indiaevisaguide.com/
 
 **Official portal:** https://indianvisaonline.gov.in/evisa/  
 

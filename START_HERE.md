@@ -1,4 +1,4 @@
-# Continue work on [India e-Visa Guide](https://indiaevisaguide.com/)
+# Continue work on [India e-Visa Guide](https://www.indiaevisaguide.com/)
 
 Read `AGENTS.md`, the current-direction revision at the top of `SPEC.md`, `README.md` and `TODO.md` before editing.
 
