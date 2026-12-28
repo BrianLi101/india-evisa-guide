@@ -75,6 +75,33 @@ Field footers distinguish directly observed portal fields (Verified At) from sou
 
 Religion uses a searchable dropdown with keyboard navigation. Agnostic, atheist, non-religious and not religious all match the single OTHERS option and reveal its explanation field when selected. The original 11 portal labels are preserved; aliases do not create additional options or fill an answer automatically.
 
+## Search indexing
+
+The site owner reports that Google Search Console shows the following 17 pages as indexed by Google. Submission of the same pages to Bing Webmaster Tools is planned. All 17 appear in the [production sitemap](https://www.indiaevisaguide.com/sitemap.xml).
+
+### Guides and tools
+
+- [Form walkthrough](https://www.indiaevisaguide.com/walkthrough/)
+- [Passport PDF tool](https://www.indiaevisaguide.com/tools/passport-pdf/)
+- [Photo JPEG tool](https://www.indiaevisaguide.com/tools/photo-jpeg/)
+- [Common problems](https://www.indiaevisaguide.com/problems/)
+- [Preparation checklist](https://www.indiaevisaguide.com/before-you-start/)
+- [Airport finder](https://www.indiaevisaguide.com/reference/airports/)
+- [After approval](https://www.indiaevisaguide.com/after-approval/)
+
+### Individual questions
+
+- [Reference in India](https://www.indiaevisaguide.com/problems/reference-in-india/)
+- [National ID number](https://www.indiaevisaguide.com/problems/national-id/)
+- [Document requirements](https://www.indiaevisaguide.com/problems/document-requirements/)
+- [Pending payments](https://www.indiaevisaguide.com/problems/payment-pending/)
+- [Retrying a payment](https://www.indiaevisaguide.com/problems/payment-retry/)
+- [Airport names](https://www.indiaevisaguide.com/problems/airport-names/)
+- [Previous visa place of issue](https://www.indiaevisaguide.com/problems/visa-place-of-issue/)
+- [ETA or application ID](https://www.indiaevisaguide.com/problems/eta-or-application-id/)
+- [Previous visa validity](https://www.indiaevisaguide.com/problems/previous-visa-validity/)
+- [Phone number format](https://www.indiaevisaguide.com/problems/phone-format/)
+
 ## Visitor counts on Vercel
 
 Enable **Web Analytics** in the Vercel project dashboard, then deploy. Production Vercel builds enable the component automatically (`VERCEL_ENV=production`); local and preview builds disable it. Set `NEXT_PUBLIC_VISITOR_ANALYTICS=false` to disable it, or `true` to test an enabled build. These are build-time settings. No API key is needed.
