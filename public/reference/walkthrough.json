@@ -1363,7 +1363,7 @@
       "id": "payment",
       "title": "Payment",
       "portalTitle": "Online VISA Fee Payment",
-      "introduction": "Finish payment only through the official portal. The companion never collects payment details or submits your application.",
+      "introduction": "Finish payment only through the official portal. The guide never collects payment details or submits your application.",
       "source": "https://indianvisaonline.gov.in/evisa/images/SampleForm.pdf#page=8",
       "evidenceStatus": "OFFICIAL",
       "groups": [

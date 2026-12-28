@@ -14,7 +14,7 @@ export default function Header() {
           <Compass size={25} />
         </span>
         <span>
-          India<span className="brand-sub">e-Visa companion</span>
+          India<span className="brand-sub">e-Visa Guide</span>
         </span>
       </a>
       <nav aria-label="Main navigation">

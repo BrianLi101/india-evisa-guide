@@ -939,7 +939,7 @@
         "id": "captcha",
         "sectionId": "registration",
         "label": "Please enter above text",
-        "description": "Complete the displayed verification on the official website. The companion does not solve or submit it.",
+        "description": "Complete the displayed verification on the official website. The guide does not solve or submit it.",
         "evidenceStatus": "LIVE_VERIFIED",
         "helpSources": [
           "https://indianvisaonline.gov.in/evisa/Registration"

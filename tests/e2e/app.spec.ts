@@ -15,6 +15,23 @@ async function reselectImage(page: Page, mode: "photo" | "passport") {
   await expect(page.locator(".image-crop-selection")).toBeVisible();
 }
 
+test("guide branding and canonical links follow the public route", async ({
+  page,
+}) => {
+  const origin = process.env.SITE_URL?.trim() || "https://indiaevisaguide.com";
+  for (const path of ["/", "/problems/airport-names/"]) {
+    await page.goto(path);
+    await expect(page).toHaveTitle(/India e-Visa Guide/);
+    await expect(
+      page.getByRole("link", { name: "India e-Visa Guide", exact: true }),
+    ).toHaveAttribute("href", "/");
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+      "href",
+      new URL(path, origin).href,
+    );
+  }
+});
+
 test("missing HEIC decoder reports a local error and allows another image", async ({
   page,
 }) => {

@@ -1,12 +1,16 @@
+import { siteOrigin } from "@/lib/site";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import VisitorAnalytics from "@/components/VisitorAnalytics";
 import { PORTAL } from "@/content/data";
 import "./globals.css";
 export const metadata: Metadata = {
+  metadataBase: siteOrigin,
+  alternates: { canonical: "./" },
+  applicationName: "India e-Visa Guide",
   title: {
-    default: "India e-Visa Companion · Prepare with peace of mind",
-    template: "%s · India e-Visa Companion",
+    default: "India e-Visa Guide · Prepare with peace of mind",
+    template: "%s · India e-Visa Guide",
   },
   description:
     "Searchable help for the official India e-Visa form, with sourced field guidance and local photo and passport tools. No personal answers needed.",
@@ -28,7 +32,7 @@ export default function RootLayout({
         <footer className="site-footer">
           <div>
             <strong>made with frustration ❤️</strong>
-            <p>Independent companion · Not a government service</p>
+            <p>Independent guide · Not a government service</p>
           </div>
           <div>
             <a href="/privacy/" target="_blank" rel="noreferrer">

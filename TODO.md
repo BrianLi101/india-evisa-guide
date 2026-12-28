@@ -24,9 +24,8 @@ This is a searchable field guide and continuous walkthrough with local file tool
 - Consider local PDF recompression and perspective correction if needed. Existing PDFs currently require one page and compliant size and remain unchanged.
 - Add adult tourist subcategory variants as their exact fields are verified; minor, business, medical and other visa categories are not comprehensively covered.
 - The worksheet is retired. Legacy ciphertext can be exported or explicitly deleted; decrypt/import/edit are not exposed in the guide. Keep original passphrases with backups.
-- Independent security review before broad public launch. Inspect the actual hosting configuration and disable provider analytics. Current review and tests are local; no production host has been verified.
-- Set a real `SITE_URL` before publishing so the sitemap contains canonical URLs. This work has not been deployed.
+- Review production security headers and hosting settings at https://indiaevisaguide.com/. Verify that analytics are limited to the authorized Vercel visitor counts.
 
 ## Intentional boundaries
 
-No submission automation, government-site autofill, CAPTCHA solving, payment handling, cloud conversion, OCR service, analytics, account system, or remote applicant storage. No automatic assertion that a converted image/PDF is readable or officially acceptable. No guarantee of saving changes after a force-quit while an encrypted save is pending.
+No submission automation, government-site autofill, CAPTCHA solving, payment handling, cloud conversion, OCR service, interaction tracking, account system, or remote applicant storage. No automatic assertion that a converted image/PDF is readable or officially acceptable. No guarantee of saving changes after a force-quit while an encrypted save is pending.

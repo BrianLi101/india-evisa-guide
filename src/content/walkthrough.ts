@@ -44,7 +44,7 @@ export type WalkthroughPage = {
 
 // Registration and applicant screens follow the synthetic session on 2026-10-18.
 // Document upload and payment still follow the official sample.
-// The official review screen is intentionally omitted from the companion.
+// The official review screen is intentionally omitted from the guide.
 // Labels omit required asterisks; no current requiredness is inferred.
 // Expand only where we offer useful choices, formatting guidance or issue help.
 // Other fields stay in form order as plain labels; their full guides remain searchable.
@@ -296,7 +296,7 @@ export const walkthroughPages: WalkthroughPage[] = [
     title: "Payment",
     portalTitle: "Online VISA Fee Payment",
     introduction:
-      "Finish payment only through the official portal. The companion never collects payment details or submits your application.",
+      "Finish payment only through the official portal. The guide never collects payment details or submits your application.",
     source: `${SAMPLE}#page=8`,
     evidenceStatus: "OFFICIAL",
     groups: [

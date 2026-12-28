@@ -262,7 +262,7 @@
         "User-reported overlapping upload controls · 19 October 2026"
       ],
       "lastReviewedAt": "2026-10-19",
-      "caveats": "Before continuing, make sure the file status shows it has uploaded and the preview displays the correct file. This companion never performs the upload."
+      "caveats": "Before continuing, make sure the file status shows it has uploaded and the preview displays the correct file. This guide never performs the upload."
     },
     {
       "id": "document-requirements",
@@ -301,7 +301,7 @@
       ],
       "symptoms": "A contact, mobile or reference phone number with punctuation is rejected.",
       "explanation": "The user reported rejection of dashes, parentheses and +, and clarified that spaces may be accepted. A complete server-side character whitelist has not been independently tested.",
-      "workaround": "Remove dashes, parentheses and + yourself; the companion preserves the number you type.",
+      "workaround": "Remove dashes, parentheses and + yourself; the guide preserves the number you type.",
       "evidenceStatus": "REPORTED",
       "officialUrls": [],
       "otherSources": [

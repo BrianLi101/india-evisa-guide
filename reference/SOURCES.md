@@ -49,7 +49,7 @@ Re-fetched the public [official sample](https://indianvisaonline.gov.in/evisa/im
 
 Registration retains the earlier LIVE_VERIFIED nationality-before-passport order; the sample shows the reverse. Its passport/name gate remains distinct. The visa-service sample control and conditional purpose location are not treated as a newly verified live sequence. Employer/service questions remain NEEDS_VERIFICATION in a supplementary group, and conditional details absent from the sample retain provisional labels. The live registration web fetch timed out in this pass. No applicant gate was passed, no CAPTCHA was solved, and no application or payment was submitted. Nine sample screens do not establish current live pagination for every applicant.
 
-The companion now omits the Confirm Details screen and its repeated field records at the user's request. Its walkthrough has eight sections; this product change does not alter the nine-screen source observation above.
+The guide now omits the Confirm Details screen and its repeated field records at the user's request. Its walkthrough has eight sections; this product change does not alter the nine-screen source observation above.
 
 ## Clarified guidance — 17 October 2026
 
@@ -99,7 +99,7 @@ Source: <https://indianvisaonline.gov.in/evisa/images/SampleForm.pdf>, eight-pag
 - Document page 5: six additional background questions; photo upload screenshot with separate Upload Photo action and a stated 350 × 350 minimum dimension.
 - Document page 6: passport document upload screenshot with separate Upload Document action and status.
 - Its document instructions specify PDF, minimum 10 KB and maximum 300 KB; the passport photograph/details page (name, birth date, nationality, expiry); the same passport entered in Passport Details; English-language documents, including business cards and invitations; and possible rejection for unclear or noncompliant documents. All seven numbered instructions are paraphrased in the passport tool’s disclosure (the two size rules share one bullet). This is published sample evidence, not a live upload-screen test. The converter’s 30 MB image-input limit and existing-PDF single-page restriction are separate app limits.
-- Document pages 7–8: final review and payment, which the companion intentionally does not reproduce as submission controls.
+- Document pages 7–8: final review and payment, which the guide intentionally does not reproduce as submission controls.
 
 The sample lacks the occupation section described in initial user research. That section is provisional and not attributed to the sample. Later current-page order and dynamic validation were not observed live. Individual `OFFICIAL` field records mean that the label/help is supported by the sample, not that every conditional control or dropdown has been verified.
 
@@ -174,4 +174,4 @@ The user reconfirmed that they completed an actual applicant session to check th
 
 ## Interactive Religion sample — 17 October 2026
 
-User reported that selecting OTHERS on the official form reveals a secondary field in which NA can be entered. The companion now reproduces this as an interactive sample. The option list remains REPORTED; the conditional explanation is supported by the official sample and user observation. The hint says “Enter your explanation, or NA if not applicable”; no unconditional acceptance of NA or full live validation is claimed. All sample selections/text stay in memory and are never persisted or transmitted. The existing religionOther link opens the dependent sample field.
+User reported that selecting OTHERS on the official form reveals a secondary field in which NA can be entered. The guide now reproduces this as an interactive sample. The option list remains REPORTED; the conditional explanation is supported by the official sample and user observation. The hint says “Enter your explanation, or NA if not applicable”; no unconditional acceptance of NA or full live validation is claimed. All sample selections/text stay in memory and are never persisted or transmitted. The existing religionOther link opens the dependent sample field.

@@ -1,13 +1,15 @@
-# India e-Visa Companion — MVP Product & Technical Specification
+# India e-Visa Guide — MVP Product & Technical Specification
 
 **Status:** Search and walkthrough revision (17 October 2026)
 **Audience:** Codex and human contributors  
 **Project:** Independent, privacy-first helper for India's official e-Visa application  
+**Guide:** https://indiaevisaguide.com/
+
 **Official portal:** https://indianvisaonline.gov.in/evisa/  
 
 ## Live metadata collection — 18 October 2026
 
-The user explicitly authorized a synthetic official-portal research session, including the CAPTCHA and later the background declaration. This narrow research authorization supersedes the historical no-test-session restriction below; it does not authorize automation in the companion product. Record all observed metadata even for plain walkthrough rows: headings/order, required markers, HTML limits, exact choices, conditional behavior, help text and validation errors. Keep observations scoped to the tested adult U.S. ordinary-passport, 30-day tourist route and preserve unknowns. No application/session identifiers or applicant answers belong in the saved capture. The session reached initial PhotoUpload without uploading files, final submission or payment.
+The user explicitly authorized a synthetic official-portal research session, including the CAPTCHA and later the background declaration. This narrow research authorization supersedes the historical no-test-session restriction below; it does not authorize automation in the guide. Record all observed metadata even for plain walkthrough rows: headings/order, required markers, HTML limits, exact choices, conditional behavior, help text and validation errors. Keep observations scoped to the tested adult U.S. ordinary-passport, 30-day tourist route and preserve unknowns. No application/session identifiers or applicant answers belong in the saved capture. The session reached initial PhotoUpload without uploading files, final submission or payment.
 
 Use the live capture for applicant, family/employment, travel and background field structure. Purpose precedes derived Purpose/Visa Service summaries and arrival date at registration. Search and walkthrough continue sharing FieldReference. Retain the continuous, collapsed guide and omit the review screen. Detailed raw metadata is exported independently at `/reference/portal-capture.json`; later upload/payment remain sample-based. Existing reported advice retains its attribution.
 
@@ -73,7 +75,7 @@ This revision supersedes the worksheet/draft requirements in the original brief 
 
 ## 1. Product goal
 
-Build a polished, trustworthy, free-to-use companion website that helps a traveler prepare and complete India's official e-Visa application. The government website remains the only place to submit an application, complete CAPTCHA, make payment, and receive a visa. This is NOT an unofficial visa application service, a government site, a proxy, an autofill extension, or a visa submission service.
+Build a polished, trustworthy, free-to-use website that helps a traveler prepare and complete India's official e-Visa application. The government website remains the only place to submit an application, complete CAPTCHA, make payment, and receive a visa. This is NOT an unofficial visa application service, a government site, a proxy, an autofill extension, or a visa submission service.
 
 Visitors should be able to: (a) look up a confusing question immediately; (b) prepare a compliant passport PDF and applicant photograph entirely in-browser; (c) work through a page-by-page, field-by-field guided worksheet matching the official form; (d) optionally save their worksheet as a passphrase-encrypted local draft; (e) copy answers manually into the official government form; and (f) resolve city/airport/region name discrepancies.
 

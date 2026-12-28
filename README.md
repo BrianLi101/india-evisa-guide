@@ -1,6 +1,8 @@
-# India e-Visa Companion
+# India e-Visa Guide
 
-An independent static field guide for India’s official e-Visa form. Search a confusing field or follow the continuous walkthrough beside the official form. Look up airport names and prepare a passport PDF/photo locally. Old guide links still open the matching field on home. Complete the application and make payments only on the government portal.
+[India e-Visa Guide](https://indiaevisaguide.com/) is an independent static field guide for India’s official e-Visa form. Search a confusing field or follow the continuous walkthrough beside the official form. Look up airport names and prepare a passport PDF/photo locally. Old guide links still open the matching field on home. Complete the application and make payments only on the government portal.
+
+The build uses `https://indiaevisaguide.com` for canonical links, the sitemap and robots.txt. Set `SITE_URL` only to override that origin.
 
 ## Run locally
 
@@ -49,7 +51,7 @@ Next.js App Router, React, strict TypeScript and static export. The local previe
 
 Queries and selected files stay in volatile browser memory. Optional file tools never upload documents. HEIC may download bundled same-origin decoder code; after relevant static assets load, processing works with networking blocked. No service worker means fresh-page offline navigation is not supported.
 
-Production CSP uses hashed scripts, `connect-src 'none'` when analytics is disabled (or `'self'` for the same-origin Vercel endpoint when enabled), `form-action 'none'`, and `worker-src blob:` for the bundled decoder. Hosting request logs may contain ordinary network metadata. Set `SITE_URL` before deployment. Downloaded files are managed by the user; local processing cannot protect against a compromised device or extension.
+Production CSP uses hashed scripts, `connect-src 'none'` when analytics is disabled (or `'self'` for the same-origin Vercel endpoint when enabled), `form-action 'none'`, and `worker-src blob:` for the bundled decoder. Hosting request logs may contain ordinary network metadata. Downloaded files are managed by the user; local processing cannot protect against a compromised device or extension.
 
 Legacy drafts use PBKDF2-SHA-256 (600,000 iterations) and AES-256-GCM. The existing crypto/schema code and unit tests remain for backup compatibility; no new drafts can be created in the UI. Export preserves ciphertext exactly. Deletion checks the previous nonce to avoid deleting a draft changed by another tab.
 
@@ -57,7 +59,7 @@ Legacy drafts use PBKDF2-SHA-256 (600,000 iterations) and AES-256-GCM. The exist
 
 Build generates static public JSON references. `portalObservations` contains directly observed control facts, with per-field date, source and context. Older internal field seeds contain sample/provisional metadata and must not be treated as a complete live form schema. The UI and public JSON distinguish observed lists from separately sourced reported lists; legacy preparation options/validation rules are excluded. The National ID example reads “U.S. applicant without a national ID? Enter NA.” The official sample supports NA when not applicable; the U.S. scenario is a reported walkthrough example, not a blanket exemption.
 
-Run the commands above for build, typecheck, lint, unit tests and Chromium end-to-end tests. `TESTING.md` records the current verification pass and historical checks; `TODO.md` lists coverage limits. A synthetic government draft was created during the explicitly authorized manual research session. The user separately approved the CAPTCHA and background declaration. Research stopped at PhotoUpload: no file was uploaded, no final application was submitted and no payment was made. The companion itself contains no government automation. This project has not been deployed.
+Run the commands above for build, typecheck, lint, unit tests and Chromium end-to-end tests. `TESTING.md` records the current verification pass and historical checks; `TODO.md` lists coverage limits. A synthetic government draft was created during the explicitly authorized manual research session. The user separately approved the CAPTCHA and background declaration. Research stopped at PhotoUpload: no file was uploaded, no final application was submitted and no payment was made. The guide itself contains no government automation.
 
 Text fields accept optional in-memory input with character counts, known limits, email/date checks and employer punctuation feedback. Formatting suggestions are explicit and undoable; unknown portal restrictions are not treated as validation rules. Switching fields clears the input.
 

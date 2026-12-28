@@ -288,7 +288,7 @@ export default function Walkthrough() {
         ))}
       </div>
       <p className="walkthrough-privacy">
-        Independent companion · Your application is completed on the official
+        Independent guide · Your application is completed on the official
         portal.
       </p>
     </div>

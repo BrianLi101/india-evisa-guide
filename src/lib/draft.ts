@@ -252,7 +252,9 @@ function database(): Promise<IDBDatabase> {
       );
     request.onblocked = () =>
       reject(
-        new Error("Close other companion tabs before changing local storage."),
+        new Error(
+          "Close other India e-Visa Guide tabs before changing local storage.",
+        ),
       );
   });
 }

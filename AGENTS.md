@@ -1,6 +1,6 @@
-# Codex repository instructions — India e-Visa Companion
+# Codex repository instructions — India e-Visa Guide
 
-- This is an independent, privacy-first e-Visa companion; the official portal alone submits applications and processes payments. Read `SPEC.md` for product requirements and the source/verification policy.
+- This is an independent, privacy-first e-Visa guide; the official portal alone submits applications and processes payments. Read `SPEC.md` for product requirements and the source/verification policy.
 - Your primary task is to **implement and test a functioning static website**, not to return a design-only plan. Work in testable vertical slices; favor practical, working UX over architectural overengineering.
 - **Never upload or transmit any applicant answer, document, photo, PDF, or draft.** Do not create server-side APIs for personal data, login, third-party tracking, remote image conversion, or government-site submission. Use static assets and local browser processing only.
 - Never store unencrypted sensitive answers in cookies, localStorage, IndexedDB, or URL parameters. Use passphrase-derived authenticated encryption for opt-in persistent drafts and hold plaintext only in memory while unlocked.

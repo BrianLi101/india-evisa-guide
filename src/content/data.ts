@@ -227,7 +227,7 @@ add(
   "registration",
   "captcha",
   "Please enter above text",
-  "Complete the displayed verification on the official website. The companion does not solve or submit it.",
+  "Complete the displayed verification on the official website. The guide does not solve or submit it.",
   live,
 );
 add(
@@ -1095,7 +1095,7 @@ const issueSeed: (Omit<KnownIssue, "lastReviewedAt" | "otherSources"> & {
     ],
     lastReviewedAt: "2026-10-19",
     caveats:
-      "Before continuing, make sure the file status shows it has uploaded and the preview displays the correct file. This companion never performs the upload.",
+      "Before continuing, make sure the file status shows it has uploaded and the preview displays the correct file. This guide never performs the upload.",
   },
   {
     id: "document-requirements",
@@ -1133,7 +1133,7 @@ const issueSeed: (Omit<KnownIssue, "lastReviewedAt" | "otherSources"> & {
     explanation:
       "The user reported rejection of dashes, parentheses and +, and clarified that spaces may be accepted. A complete server-side character whitelist has not been independently tested.",
     workaround:
-      "Remove dashes, parentheses and + yourself; the companion preserves the number you type.",
+      "Remove dashes, parentheses and + yourself; the guide preserves the number you type.",
     evidenceStatus: "REPORTED",
     officialUrls: [],
     otherSources: ["User-reported phone formatting guidance · 19 October 2026"],

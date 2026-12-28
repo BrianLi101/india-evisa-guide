@@ -2,7 +2,7 @@
 
 Builds passed with analytics disabled and explicitly enabled. Lint, standalone TypeScript and all 53 unit tests passed. The full existing Chromium suite passed (39 tests); the enabled-only analytics test was skipped in that run. Separate analytics checks passed in both modes: no script requests when disabled, and fixed homepage URL/route/path with queries/fragments removed when enabled. The enabled check rejects a custom event and confirms search and passport-file selection produce no additional telemetry. It uses an intercepted SDK script/endpoint; it does not verify Vercel ingestion or send telemetry. The lockfile passed `npm ci --dry-run --ignore-scripts`.
 
-Vercel project dashboard enablement, deployment and live visitor counts remain unverified. Production Vercel builds enable analytics automatically, with a build-time opt-out. The React adapter intentionally replaces the Next adapter to avoid automatic route tracking. Vercel's standard visit metadata is disclosed in the privacy page.
+Vercel project dashboard enablement and live visitor counts remain unverified. Production Vercel builds enable analytics automatically, with a build-time opt-out. The React adapter intentionally replaces the Next adapter to avoid automatic route tracking. Vercel's standard visit metadata is disclosed in the privacy page.
 
 # Phone spacing clarification — 19 October 2026
 
@@ -198,7 +198,7 @@ The local Codex browser independently searched Religion, selected it in place, a
 
 Build, typecheck, lint and all 33 unit tests passed. The full Chromium suite passed all 26 tests (21.0 seconds). Native sample dropdowns are selectable; Religion OTHERS reveals an editable “If Others, Please specify” field. Tests cover entering NA, hiding/revealing the field without losing its in-memory text, clearing it on reload, direct field links, keyboard focus, axe accessibility and 390px mobile overflow. Interaction produces no network requests, cookies, Web Storage or IndexedDB entries, and answers never enter the URL.
 
-The local Codex browser independently selected OTHERS and entered NA in the revealed field. Screenshots: `test-results/religion-others-sample.png` and `test-results/religion-others-mobile.png`. This verifies the companion interaction, not live government behavior; the Religion choices remain labeled REPORTED.
+The local Codex browser independently selected OTHERS and entered NA in the revealed field. Screenshots: `test-results/religion-others-sample.png` and `test-results/religion-others-mobile.png`. This verifies the guide interaction, not live government behavior; the Religion choices remain labeled REPORTED.
 
 # Compact field preview verification — 17 October 2026
 

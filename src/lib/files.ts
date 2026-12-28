@@ -204,8 +204,8 @@ export async function createPassport(
     try {
       async function pdf(scan: Blob) {
         const doc = await PDFDocument.create();
-        doc.setProducer("India e-Visa Companion · local conversion");
-        doc.setCreator("India e-Visa Companion");
+        doc.setProducer("India e-Visa Guide · local conversion");
+        doc.setCreator("India e-Visa Guide");
         const data = await scan.arrayBuffer();
         const embedded =
           scan.type === "image/png"
